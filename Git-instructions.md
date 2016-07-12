@@ -17,5 +17,5 @@ Step 2: Merge the changes and update on GitHub.
 
 ## Delete a local branch
 
-`git checkout -d name-of-branch`
+`git branch -d name-of-branch`
 
