@@ -19,3 +19,8 @@ Step 2: Merge the changes and update on GitHub.
 
 `git branch -d name-of-branch`
 
+## push local branch to remote github
+
+`git push origin name-of-local-branch`
+
+
