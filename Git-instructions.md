@@ -13,3 +13,9 @@ Step 2: Merge the changes and update on GitHub.
 `git merge --no-ff adminLogonFeature`
 
 `git push origin qa`
+
+
+## Delete a local branch
+
+`git checkout -d name-of-branch`
+
